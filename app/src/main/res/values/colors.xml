@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0E1116</color>
+    <color name="surface">#171B22</color>
+    <color name="surfaceVariant">#20262F</color>
+    <color name="onSurface">#F2F4F7</color>
+    <color name="onSurfaceVariant">#B7BFCB</color>
+    <color name="onSurfaceMuted">#7E8795</color>
+    <color name="primary">#5B8DEF</color>
+    <color name="danger">#E5584D</color>
+</resources>
