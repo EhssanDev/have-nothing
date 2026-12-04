@@ -71,8 +71,9 @@ class MainActivity : AppCompatActivity() {
         col.addView(permissionCard(
             "الظهور فوق التطبيقات الأخرى",
             if (overlayOn) "مفعّل" else "غير مفعّل — فعّله عشان تظهر الفقاعة",
-            overlayOn
-        ) { startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName"))) }, topMargin = dp(10))
+            overlayOn,
+            topMargin = dp(10)
+        ) { startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName"))) })
 
         val ready = accessibilityOn && overlayOn
         val toggleBtn = label(
